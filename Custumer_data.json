@@ -1,0 +1,58 @@
+{
+    "Custumer": [
+        {
+            "name": "Rohit",
+            "phone": 123,
+            "email": "Rhoit@gmail.com",
+            "req": "sofa 3x3",
+            "visit": 2,
+            "Custumer_Count": 1,
+            "time_of_first_visit": "2026-12-14 09:51:44"
+        },
+        {
+            "name": "Ram",
+            "phone": "123456789",
+            "email": "Ram@gmail.com",
+            "req": "sofa",
+            "visit": 1,
+            "Custumer_Count": 2,
+            "time_of_first_visit": "2026-12-14 10:09:47"
+        },
+        {
+            "name": "Sahil Patil",
+            "phone": 77677656,
+            "email": "Sahilpatil@gmail.com",
+            "req": "Sofa with furniture",
+            "visit": 1,
+            "Custumer_Count": 3,
+            "time_of_first_visit": "2026-12-14 21:01:31"
+        },
+        {
+            "name": "hu",
+            "phone": 12345,
+            "email": "@.",
+            "req": "sofa",
+            "visit": 1,
+            "Custumer_Count": 4,
+            "time_of_first_visit": "2026-12-14 21:06:33"
+        },
+        {
+            "name": "oijds",
+            "phone": 123,
+            "email": "@.",
+            "req": "sofa",
+            "visit": 1,
+            "Custumer_Count": 5,
+            "time_of_first_visit": "2026-12-26 23:07:37"
+        },
+        {
+            "name": "jila",
+            "phone": 2003948484,
+            "email": "jikkkema@gmail.com",
+            "req": "curtain",
+            "visit": 1,
+            "Custumer_Count": 6,
+            "time_of_first_visit": "2026-12-26 23:11:34"
+        }
+    ]
+}

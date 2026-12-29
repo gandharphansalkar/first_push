@@ -1,0 +1,9 @@
+Git Command 
+To know the version of git enter "git --version"
+
+To set Your user name of github `git config --global user.name "Name"`
+
+To set you Gmail `git config --global user.email "Gmail.com"`
+
+
+hi
